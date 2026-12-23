@@ -1,2 +1,23 @@
-# cd4017-password-lock
-Digital password lock using CD4017 counters, a CD4081 AND gate and a 555 timer.
+# Password Lock using CD4017 and 555 Timer
+
+A digital logic design project: a password lock built on breadboards with logic ICs, with no microcontroller or code.
+
+![Circuit on breadboard](circuit.jpg)
+
+## Main components
+- 5 × CD4017BE decade counter
+- 1 × CD4081 quad 2-input AND gate
+- 1 × 555 timer
+- 7 × push buttons
+- LEDs, resistors, diodes, capacitors
+- Breadboards and jumper wires
+
+## About the parts
+| Part | What it does in general |
+|---|---|
+| CD4017BE | Counts clock pulses and drives one of ten outputs HIGH at a time |
+| CD4081 | Four AND gates: each output is HIGH only when both inputs are HIGH |
+| 555 timer | Produces timed pulses or delays, depending on how it is wired |
+
+## Why hardware only?
+The circuit uses counters, gates and a timer instead of a microcontroller. There is no firmware: its behaviour is set entirely by the wiring.
